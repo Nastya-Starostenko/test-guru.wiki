@@ -1,2 +1,2 @@
-ER diagram for test-guru project 
+image::https://user-images.githubusercontent.com/26300221/165996351-00380a3d-1aff-41ef-8c10-c915d3acb543.jpg[er-diagram]ER diagram for test-guru project 
 ![test-guru](https://user-images.githubusercontent.com/26300221/165996351-00380a3d-1aff-41ef-8c10-c915d3acb543.jpg)
