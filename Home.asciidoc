@@ -1,4 +1,3 @@
 ER diagram for test-guru project 
 
-![test-guru](https://user-images.githubusercontent.com/26300221/166414346-e96c0203-14ed-4051-8598-8e80049a14ca.jpg)
-
+image::https://user-images.githubusercontent.com/26300221/166414346-e96c0203-14ed-4051-8598-8e80049a14ca.jpg[er-diagram]
